@@ -12,3 +12,39 @@ This project is a very basic and simple python CLI trivia game. It connects to t
 4. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
+
+
+# Example output of the game
+=====================================
+      Welcome to the Trivia Game     
+=====================================
+
+--- Select a Category ---
+1. Science: Computers
+2. Entertainment: Video Games
+3. History
+4. Refresh Categories
+0. Quit Game
+Enter choice (0-4): 1
+
+--- Select Difficulty ---
+1. Easy
+2. Medium
+3. Hard
+0. Quit Game
+Enter choice (0-3): 2
+
+--- Select a Question ---
+1. When was the programming language "C#" released?
+2. What does CPU stand for?
+...
+
+Question: When was the programming language "C#" released?
+1. 1998
+2. 1999
+3. 2000
+4. 2001
+Your answer (1-4): 3
+Correct!
+
+Press Enter to return to the main menu...
