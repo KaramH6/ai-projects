@@ -14,11 +14,11 @@ This project is a very basic and simple python CLI trivia game. It connects to t
    pip install -r requirements.txt
 
 
-# Example output of the game
-=====================================
-      Welcome to the Trivia Game     
-=====================================
+## Example output of the game
 
+-------------------------------------
+      Welcome to the Trivia Game     
+-------------------------------------
 --- Select a Category ---
 1. Science: Computers
 2. Entertainment: Video Games
