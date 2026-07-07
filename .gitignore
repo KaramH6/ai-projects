@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+*.log
+# added scores for future proofing if i want to add the scores storage feature later on
+scores.txt 
