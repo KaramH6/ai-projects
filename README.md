@@ -1,9 +1,15 @@
 # Basketball Extraction Showdown
 
+This project evaluates four different approaches to Named Entity Recognition (NER) on a small custom basketball dataset:
+* **Regex:** Hardcoded pattern matching.
+* **spaCy:** Pretrained CPU based NER pipeline.
+* **Transformer (BERT):** Pretrained GPU accelerated NER model.
+* **LLM (Foundry):** Prompt based extraction via API.
+
 ## Domain
 * **Domain:** Basketball box scores and game recaps.
 * **Entities:** `ROSTER_POSITION`, `STAT_METRIC`, `COURT_ACTION`.
-* **Purpose:** Custom domain specific jargon/vocab. Challenges model generalization compared to standard NER labels (PERSON/ORG/DATE). Provides good test cases for example, slang like dime or fadeaway.
+* **Purpose:** Custom domain-specific jargon/vocab. Challenges model generalization compared to standard NER labels (PERSON/ORG/DATE). Provides good test cases for example, slang like dime or fadeaway.
 
 ## Label Mismatch Strategy
 * **Models:** spaCy (`en_core_web_sm`) and BERT (`dslim/bert-base-NER`).
