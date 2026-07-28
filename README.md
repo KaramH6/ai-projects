@@ -1,4 +1,4 @@
-# Phase 3: Agentic Action Layer
+# Agentic Action Layer
 
 ## Introduction
 This project introduces an agent based action layer on top of the existing Multilingual RAG Pipeline. While the core RAG system successfully retrieves and synthesizes answers from university policy documents, this addition wraps that pipeline into a tool calling framework. The system can now act autonomously: it evaluates its own search results and takes real world action by filing GitHub issues when it detects genuine gaps in the knowledge base.
