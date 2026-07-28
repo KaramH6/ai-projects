@@ -1,0 +1,5 @@
+Forced Gap: https://smith.langchain.com/public/f464e6a8-1a40-4193-a2a7-6535f9119180/r/019fa86b-6369-7602-a1d1-30f7c4904ecd?start_time=2026-07-28T11%3A10%3A37.929419Z
+Arabic Loose: https://smith.langchain.com/public/20f4aada-2ac2-4897-82fa-f090fc9dd71f/r/019fa86a-fb40-7510-acc2-d29fff20840b?start_time=2026-07-28T11%3A10%3A11.26486Z
+Arabic Strict: https://smith.langchain.com/public/5496df3c-0de1-433e-a6c9-4007d4caacd1/r/019fa86a-d275-7e92-b33f-98a7ce15b928?start_time=2026-07-28T11%3A10%3A00.821818Z
+English Loose: https://smith.langchain.com/public/2810de3e-08ba-498b-9859-8f9694c1ead7/r/019fa86a-4bf9-7741-8748-135f05af2aaa?start_time=2026-07-28T11%3A09%3A26.393828Z
+English Strict: https://smith.langchain.com/public/26279db6-1432-463f-8f37-1e65769fab27/r/019fa869-a0fb-73d2-b222-7e2b03fd0a70?start_time=2026-07-28T11%3A08%3A42.619648Z
